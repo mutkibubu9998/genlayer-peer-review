@@ -9,14 +9,10 @@ methodology and clarity, returning strict JSON with a verdict band
 findings list with severities, plus a short rationale.
 
 **Deployed on StudioNet (fee-charging Studio v0.123 / Consensus v0.6):**
-DEPLOY PENDING — the StudioNet deploy failed twice on 2026-11-26
-with a VM egress-proxy timeout (`Connection to establish proxy tunnel
-timed out after 5000ms` reading the Studio chain id from
-https://studio.genlayer.com/api); the contract itself is complete and
-fully tested (see Tests below). Retry the deploy with the command in
-the Deploy section below, then fill in the contract address and tx
-hash here and in
-`~/workspace/genlayer/submissions/peer-review-submission.md`.
+contract `0x72Dec7088070fFb8161F7237914AC07bBE154170`, deploy tx
+`0x8de15e7c5c0fd89d25ff1fa9f18dce31834372c412b399c605a84ad48415b972`
+(2026-11-26, consensus ACCEPTED). The contract is complete and fully
+tested (see Tests below).
 
 ## How it works
 
